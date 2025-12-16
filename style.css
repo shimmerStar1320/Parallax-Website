@@ -1,0 +1,58 @@
+.textBg{ 
+   background:  #313534;
+  color:white ;  
+  padding: 5px 5px;
+  font-size: 30px;
+    height:100%;
+} 
+
+.top{
+  text-align: center;
+  top:40%;
+  position: absolute;
+  width: 100%;
+}
+
+.light_S{
+  color: #313534;
+  text-align: center;
+  padding: 50px;
+}
+
+.dark_S{
+  background-color: #313534;
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+p{
+  font-size: 20px;
+}
+
+
+
+.pimg1{
+    background-image: url(images/image1.png);
+    min-height: 725px;
+    position:relative;
+    background-attachment: fixed;
+}
+
+.pimg2{
+  background-image: url(images/image2.png);
+  min-height: 400px;
+  background-size: cover;
+  position: relative;
+     background-attachment: fixed;
+}
+
+
+.pimg3{
+  background-image: url(images/image3.png);
+  min-height: 400px;
+  background-size: cover;
+  position: relative;
+background-attachment: fixed;
+}
+
